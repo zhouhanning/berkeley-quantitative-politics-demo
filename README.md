@@ -3,9 +3,8 @@
 This repository contains an interactive web demo built from a **Berkeley Quantitative Politics** problem set.
 
 ## Live demo
-
-If you deploy the app to Streamlit Cloud, put the link here, for example:
-`https://your-app-name.streamlit.app`
+Live Streamlit app:
+`https://zhouhanning-berkeley-quantitative-politics-demo-app-9u753p.streamlit.app/`
 
 ## What the demo includes
 
@@ -51,7 +50,7 @@ Deploy `app.py` from GitHub to **Streamlit Community Cloud**:
 
 Streamlit Cloud will automatically install dependencies and host the demo.
 
-## Note about the original homework notebook
+## About this project
 
-This repo is designed to avoid modifying your assignment artifact `PS1.ipynb`. The interactive demo code lives in `app.py` and `analysis.py`.
+This interactive demo is adapted from a **Berkeley Quantitative Politics** coursework assignment and republishes the key analysis workflows (Q1 election forecasting and Q2 state capacity) as an interactive web experience.
 
